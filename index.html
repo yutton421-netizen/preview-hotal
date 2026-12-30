@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>農家民宿 穂多瑠｜会津・北会津の農家民宿</title>
+<meta name="description" content="福島県会津若松市北会津町石原の農家民宿 穂多瑠。1組限定の宿で、農薬を使わず栽培した米と新鮮な野菜、郷土料理を味わえます。農業体験・料理体験ができ、真空管オーディオルームもあります。ご予約・お問い合わせはお電話で。">
+<meta property="og:title" content="農家民宿 穂多瑠｜会津・北会津の農家民宿">
+<meta property="og:description" content="北会津の田んぼに、ひと組だけの夜。農薬を使わず栽培した米と郷土料理を味わう、1組限定の農家民宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.47&amp;w=1200&amp;h=630">
+<meta name="theme-color" content="#1f2d27">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231f2d27'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23e9ede8' font-family='serif'%3E%E7%A9%82%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "農家民宿 穂多瑠",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "福島県",
+    "addressLocality": "会津若松市",
+    "streetAddress": "北会津町石原406"
+  },
+  "telephone": "090-5353-1124"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ---------- 変数 ---------- */
+:root {
+  /* 色：杉林の深緑／水田の薄緑／実った穂の色（電話ボタン専用） */
+  --deep: #1f2d27;
+  --deep-line: rgba(233, 237, 232, .28);
+  --deep-sub: #b9c4bc;
+  --mist: #e9ede8;
+  --mist-line: rgba(31, 45, 39, .26);
+  --mist-sub: #4c5b53;
+  --grain: #dba63f;
+  --grain-hover: #e9b957;
+  /* フォント */
+  --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 文字サイズ */
+  --fs-xl: 34px;
+  --fs-l: 28px;
+  --fs-m: 24px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+  /* 余白・形 */
+  --gutter: 20px;
+  --section: 96px;
+  --container: 1100px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo: saturate(.92) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root { --gutter: 40px; --section: 120px; --fs-xl: 48px; --fs-l: 40px; --fs-m: 24px; --fs-s: 24px; }
+}
+@media (min-width: 1024px) {
+  :root { --fs-xl: 56px; --fs-m: 32px; }
+}
+
+/* ---------- 基本 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--deep);
+  color: var(--deep);
+  font: 400 var(--fs-body)/1.8 var(--sans);
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, dl, dd, address { margin: 0; font-style: normal; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.4; letter-spacing: .08em; }
+img { display: block; width: 100%; height: auto; background: #56665c; filter: var(--photo); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--grain); outline-offset: 4px; }
+.tone-light :focus-visible { outline-color: var(--deep); }
+p { text-wrap: pretty; }
+a[href^="tel:"] { white-space: nowrap; }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.tone-light { background: var(--mist); color: var(--deep); --line: var(--mist-line); --sub: var(--mist-sub); }
+.tone-dark { background: var(--deep); color: var(--mist); --line: var(--deep-line); --sub: var(--deep-sub); }
+.sublabel { font: 500 var(--fs-note)/1.4 var(--sans); letter-spacing: .16em; color: var(--sub); margin-bottom: 16px; }
+.section-title { font-size: var(--fs-l); }
+
+/* ---------- 電話ボタン ---------- */
+.call-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 16px;
+  min-height: 64px; padding: 16px 32px;
+  background: var(--grain); color: var(--deep);
+  border-radius: var(--radius);
+  font-weight: 500; line-height: 1.4; letter-spacing: .04em; text-decoration: none;
+  transition: background-color .2s;
+}
+.call-button:hover { background: var(--grain-hover); }
+.call-button svg, .call-bar svg { flex: none; width: 20px; height: 20px; fill: currentColor; }
+
+/* ---------- ヘッダー ---------- */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--mist); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.header-name { font-family: var(--serif); letter-spacing: .12em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-right: -8px; text-underline-offset: 8px; text-decoration-thickness: 1px; }
+
+/* ---------- ファーストビュー ---------- */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; color: var(--mist); background: var(--deep); }
+.hero-photo, .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-photo img { object-fit: cover; object-position: 38% 44%; transform-origin: 40% 48%; animation: slow-zoom 20s ease-out both; }
+.hero::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(18, 28, 23, .94) 0, rgba(18, 28, 23, .8) 34%, rgba(18, 28, 23, 0) 62%),
+    linear-gradient(to bottom, rgba(18, 28, 23, .72) 0, rgba(18, 28, 23, .42) 32%, rgba(18, 28, 23, 0) 56%);
+}
+@keyframes slow-zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero-inner { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding-top: 80px; padding-bottom: 40px; }
+.hero-name { align-self: flex-end; display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 8px; writing-mode: horizontal-tb; }
+.hero-name span { writing-mode: vertical-rl; }
+.hero-name-kind { font-size: var(--fs-body); letter-spacing: .32em; padding-top: 8px; }
+.hero-name-main { font-size: clamp(64px, 11.5svh, 88px); line-height: 1; letter-spacing: .08em; }
+.hero-catch { font: 500 var(--fs-xl)/1.4 var(--serif); letter-spacing: .08em; }
+.hero-sub { margin-top: 16px; }
+.hero .call-button { margin-top: 24px; width: 100%; }
+
+/* ---------- 選ばれる理由 ---------- */
+.reason { border-top: 1px solid var(--line); padding-top: 24px; margin-top: 64px; }
+.reason-text { position: relative; padding-top: 32px; }
+.reason-number { font: 500 var(--fs-s)/1.4 var(--serif); letter-spacing: .08em; margin-bottom: 24px; }
+.reason-title { font-size: var(--fs-m); }
+.reason-body { margin-top: 24px; }
+.reason-photo { margin: 0; overflow: hidden; }
+.reason-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.reason-pair { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.reason-pair .reason-photo:last-child { width: 56%; margin-left: auto; }
+.reason-pair .reason-photo:last-child img { aspect-ratio: 4 / 5; }
+
+/* ---------- 宿の紹介 ---------- */
+.stay { padding-bottom: var(--section); }
+.stay-wide { position: relative; }
+.stay-wide img { height: 72vh; height: 72svh; min-height: 440px; max-height: 760px; object-fit: cover; }
+.stay-vertical {
+  position: absolute; z-index: 1; top: 40px; right: var(--gutter);
+  writing-mode: vertical-rl; font: 500 var(--fs-m)/1.4 var(--serif); letter-spacing: .24em; color: var(--mist);
+}
+.stay-wide::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to left, rgba(18, 28, 23, .72), rgba(18, 28, 23, .1) 60%); }
+.stay-grid { display: grid; gap: 40px; }
+.stay-photo { position: relative; z-index: 1; margin: -96px 0 0; width: 88%; }
+.stay-photo img { aspect-ratio: 4 / 3; object-fit: cover; }
+.stay-body { margin-top: 24px; }
+
+/* ---------- 宿泊案内 ---------- */
+.guide-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.guide-row { display: grid; grid-template-columns: 88px 1fr; gap: 16px; padding-block: 24px; border-top: 1px solid var(--line); }
+.guide-row dt { font-weight: 500; }
+.guide-call { margin-top: 40px; }
+.phone-large { display: inline-flex; align-items: center; min-height: 64px; font: 500 var(--fs-l)/1.4 var(--serif); letter-spacing: .04em; white-space: nowrap; text-decoration: none; border-bottom: 1px solid currentColor; }
+
+/* ---------- アクセス ---------- */
+.access-grid { display: grid; gap: 40px; }
+.access-info { margin-top: 32px; }
+.access-info a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.access-map { position: relative; aspect-ratio: 4 / 5; background: #56665c; }
+.access-map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: saturate(.7); }
+
+/* ---------- よくある質問 ---------- */
+.faq-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-question { font-size: var(--fs-s); letter-spacing: .04em; }
+.faq-toggle {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  width: 100%; min-height: 80px; padding: 24px 0; border: 0; background: none;
+  color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; left: 0; top: 7.5px; width: 16px; height: 1px; background: currentColor; transition: transform .3s; }
+.faq-mark::after { transform: rotate(90deg); }
+[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-panel { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.faq-panel > div { overflow: hidden; min-height: 0; }
+.faq-panel p { padding-bottom: 32px; }
+.js .faq-panel:not(.is-open) { grid-template-rows: 0fr; visibility: hidden; }
+
+/* ---------- 最終CTA ---------- */
+.closing { position: relative; overflow: hidden; }
+.closing-photo { position: absolute; inset: 0; }
+.closing-photo img { height: 100%; object-fit: cover; }
+.closing::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(18, 28, 23, .66), rgba(18, 28, 23, .82) 60%, var(--deep)); }
+.closing .container { position: relative; z-index: 1; padding-block: 120px; }
+.closing-title { font-size: var(--fs-xl); }
+.closing-body { margin-top: 24px; }
+.closing .call-button { margin-top: 40px; width: 100%; min-height: 80px; }
+
+/* ---------- フッター ---------- */
+.site-footer .container { border-top: 0; padding-bottom: 40px; }
+.footer-inner { border-top: 1px solid var(--line); padding-top: 40px; }
+.footer-name { font: 500 var(--fs-s)/1.4 var(--serif); letter-spacing: .12em; }
+.footer-address { margin-top: 16px; }
+.footer-address a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; }
+.footer-note { margin-top: 24px; font-size: var(--fs-note); color: var(--sub); }
+.footer-credit { margin-top: 24px; font-size: var(--fs-note); color: var(--sub); }
+
+/* ---------- スマホ固定バー ---------- */
+.call-bar {
+  position: fixed; inset: auto 0 0; z-index: 10;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  height: calc(var(--bar) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
+  background: var(--grain); color: var(--deep); font-weight: 500; letter-spacing: .08em; text-decoration: none;
+  transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s;
+}
+.call-bar.is-visible { transform: none; visibility: visible; }
+.call-bar:focus-visible { outline-color: var(--deep); outline-offset: -6px; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); }
+}
+
+/* ---------- フェードイン ---------- */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--i, 0) * .1s); }
+.js .fade.is-shown { opacity: 1; transform: none; }
+
+/* ---------- 768px以上 ---------- */
+@media (min-width: 768px) {
+  .hero-photo img { object-position: 50% 46%; }
+  .hero::after {
+    background:
+      linear-gradient(to top, rgba(18, 28, 23, .92) 0, rgba(18, 28, 23, .62) 36%, rgba(18, 28, 23, 0) 66%),
+      linear-gradient(to left, rgba(18, 28, 23, .62) 0, rgba(18, 28, 23, 0) 44%),
+      linear-gradient(to bottom, rgba(18, 28, 23, .56) 0, rgba(18, 28, 23, 0) 32%);
+  }
+  .hero-inner { display: block; padding-block: 0; min-height: 100%; }
+  .hero-name { position: absolute; top: 96px; right: var(--gutter); gap: 24px; }
+  .hero-name-kind { font-size: var(--fs-s); padding-top: 16px; }
+  .hero-name-main { font-size: clamp(104px, 19svh, 176px); }
+  .hero-copy { position: absolute; left: var(--gutter); bottom: 64px; max-width: 760px; }
+  .hero .call-button, .closing .call-button { width: auto; padding-inline: 48px; }
+  .hero .call-button { margin-top: 32px; }
+
+  .reason { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; padding-top: 40px; margin-top: 96px; align-items: end; }
+  .reason-photo { grid-column: 1 / 8; grid-row: 1; }
+  .reason-text { grid-column: 8 / 13; grid-row: 1; padding: 0 0 0 16px; }
+  .reason-reverse .reason-photo { grid-column: 6 / 13; }
+  .reason-reverse .reason-text { grid-column: 1 / 6; padding: 0 16px 0 0; }
+  .reason-wide .reason-pair { grid-column: 1 / 13; grid-template-columns: 7fr 4fr; gap: 24px; align-items: end; }
+  .reason-wide .reason-pair .reason-photo { grid-column: auto; width: auto; }
+  .reason-wide .reason-text { grid-row: 2; grid-column: 1 / 13; display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; padding: 40px 0 0; }
+  .reason-wide .reason-number { grid-column: 1 / 2; }
+  .reason-wide .reason-title { grid-column: 2 / 8; }
+  .reason-wide .reason-body { grid-column: 8 / 13; margin-top: 8px; }
+
+  .stay-vertical { top: 64px; font-size: var(--fs-l); }
+  .stay-grid { grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; }
+  .stay-photo { width: 100%; margin-top: -160px; }
+  .stay-text { padding-top: 64px; }
+  .stay .section-title { font-size: var(--fs-m); }
+
+  .guide-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; }
+  .guide-list { margin-top: 0; }
+  .phone-large { font-size: var(--fs-l); }
+
+  .access-grid { grid-template-columns: 5fr 7fr; gap: 64px; }
+  .access-map { aspect-ratio: 4 / 3; }
+
+  .faq-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+
+  .closing .container { padding-block: 160px 120px; }
+  .call-bar { display: none; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .guide-grid, .faq-grid, .access-grid { grid-template-columns: 1fr; gap: 40px; }
+  .stay-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 359px) {
+  :root { --fs-xl: 28px; --fs-l: 24px; --fs-m: 20px; }
+}
+@media (max-width: 767px) {
+  .hero-catch, .section-title, .closing-title { letter-spacing: .04em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container header-inner">
+    <span class="header-name">農家民宿 穂多瑠</span>
+    <a class="header-call" href="tel:09053531124">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <picture class="hero-photo">
+      <source media="(min-width: 768px)" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.525&amp;w=1600&amp;h=1000 1600w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.525&amp;w=2000&amp;h=1250 2000w" sizes="100vw">
+      <img src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;w=800" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;w=800 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;w=1200 1200w" sizes="100vw" width="3024" height="4032" alt="山あいの水田ごしに見える、瓦屋根の日本の農家" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.parentNode.querySelectorAll('source').forEach(function(s){s.remove()});this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=1600'">
+    </picture>
+    <div class="container hero-inner">
+      <h1 class="hero-name"><span class="hero-name-kind">農家民宿</span> <span class="hero-name-main">穂多瑠</span></h1>
+      <div class="hero-copy">
+        <p class="hero-catch"><span class="phrase">北会津の田んぼに、</span><span class="phrase">ひと組だけの夜。</span></p>
+        <p class="hero-sub">会津若松市北会津町、1組限定の穂多瑠。<br>農薬を使わず育てた米と、郷土料理の宿。</p>
+        <a class="call-button" href="tel:09053531124"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>電話で予約・問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section tone-light" aria-labelledby="reason-title">
+    <div class="container">
+      <p class="sublabel fade">REASON</p>
+      <h2 class="section-title fade" id="reason-title"><span class="phrase">1組限定だから、</span><span class="phrase">農家の暮らしが近い。</span></h2>
+
+      <article class="reason">
+        <figure class="reason-photo fade"><img class="" src="https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533" srcset="https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533 800w, https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=1600&amp;h=1067 1600w" sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" alt="朝焼けの空を映す、田植えが終わったばかりの水田" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533'"></figure>
+        <div class="reason-text fade" style="--i:1">
+          <p class="reason-number">01</p>
+          <h3 class="reason-title"><span class="phrase">ほかのお客さんに、</span><span class="phrase">気をつかわない。</span></h3>
+          <p class="reason-body">穂多瑠がお迎えするのは1組だけです。農家の暮らしを、ひと組で使えます。話し声も笑い声も、いつもの大きさでどうぞ。</p>
+        </div>
+      </article>
+
+      <article class="reason reason-reverse">
+        <figure class="reason-photo fade"><img class="" src="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;w=800&amp;h=533" srcset="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;w=800&amp;h=533 800w, https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.62&amp;w=1600&amp;h=1067 1600w" sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" alt="黒い椀に盛った炊きたての白いごはんと味噌汁" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533'"></figure>
+        <div class="reason-text fade" style="--i:1">
+          <p class="reason-number">02</p>
+          <h3 class="reason-title"><span class="phrase">農家の米の味から、</span><span class="phrase">会津を知る。</span></h3>
+          <p class="reason-body">農薬を使わず栽培した米と、新鮮な野菜でおもてなしします。郷土料理も食べられます。土地の味は、土地で食べるのがいちばんです。</p>
+        </div>
+      </article>
+
+      <article class="reason reason-wide">
+        <div class="reason-pair">
+          <figure class="reason-photo fade"><img class="" src="https://images.unsplash.com/photo-1505471768190-275e2ad7b3f9?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533" srcset="https://images.unsplash.com/photo-1505471768190-275e2ad7b3f9?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533 800w, https://images.unsplash.com/photo-1505471768190-275e2ad7b3f9?q=80&amp;auto=format&amp;fit=crop&amp;w=1600&amp;h=1067 1600w" sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" alt="すげ笠をかぶり、水田に手を入れて苗を植える人" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=533'"></figure>
+          <figure class="reason-photo fade" style="--i:1"><img class="" src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?q=80&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=750" srcset="https://images.unsplash.com/photo-1461360228754-6e81c478b882?q=80&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=750 600w, https://images.unsplash.com/photo-1461360228754-6e81c478b882?q=80&amp;auto=format&amp;fit=crop&amp;w=1200&amp;h=1500 1200w" sizes="(min-width: 768px) 30vw, 60vw" width="800" height="1000" alt="棚にすき間なく並ぶレコード盤のジャケット" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=750'"></figure>
+        </div>
+        <div class="reason-text fade">
+          <p class="reason-number">03</p>
+          <h3 class="reason-title"><span class="phrase">土にふれて、</span><span class="phrase">真空管の音に浸る。</span></h3>
+          <p class="reason-body">農業体験と料理体験ができます。真空管オーディオルームもあります。畑の土と、やわらかな音。どちらも穂多瑠の時間です。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="stay tone-dark" aria-labelledby="stay-title">
+    <div class="stay-wide">
+      <img class="" src="https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=450" srcset="https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=450 800w, https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=80&amp;auto=format&amp;fit=crop&amp;w=1600&amp;h=900 1600w" sizes="100vw" width="1600" height="900" alt="風にそよぐ、穂をつけた一面の緑の稲" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=450'">
+      <p class="stay-vertical" aria-hidden="true">田園に、泊まる。</p>
+    </div>
+    <div class="container stay-grid">
+      <figure class="stay-photo fade"><img class="" src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;rect=500,1480,1900,1425&amp;w=800&amp;h=600" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;rect=500,1480,1900,1425&amp;w=800&amp;h=600 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;rect=500,1480,1900,1425&amp;w=1600&amp;h=1200 1600w" sizes="(min-width: 768px) 50vw, 90vw" width="1200" height="900" alt="山すそに建つ瓦屋根の農家と、手前に広がる水田" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=600'"></figure>
+      <div class="stay-text fade" style="--i:1">
+        <p class="sublabel">STAY</p>
+        <h2 class="section-title" id="stay-title"><span class="phrase">郵便局のCMロケ地に、</span><span class="phrase">そのまま泊まれる。</span></h2>
+        <p class="stay-body">穂多瑠があるのは、会津若松市北会津町の田園です。ここで、郵便局のCMが撮影されました。CMで見た方も、ぜひ泊まりに。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section tone-light" aria-labelledby="guide-title">
+    <div class="container guide-grid">
+      <div class="fade">
+        <p class="sublabel">GUIDE</p>
+        <h2 class="section-title" id="guide-title"><span class="phrase">ご予約は、</span><span class="phrase">電話1本で。</span></h2>
+        <p class="guide-call"><a class="phone-large" href="tel:09053531124">090-5353-1124</a></p>
+      </div>
+      <dl class="guide-list fade" style="--i:1">
+        <div class="guide-row"><dt>宿泊</dt><dd>1組限定</dd></div>
+        <div class="guide-row"><dt>食</dt><dd>農薬を使わず栽培した米、新鮮な野菜、郷土料理</dd></div>
+        <div class="guide-row"><dt>体験</dt><dd>農業体験、料理体験</dd></div>
+        <div class="guide-row"><dt>音楽</dt><dd>真空管オーディオルーム</dd></div>
+        <div class="guide-row"><dt>料金</dt><dd>お電話でお問い合わせください</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section tone-dark" aria-labelledby="access-title">
+    <div class="container access-grid">
+      <div class="fade">
+        <p class="sublabel">ACCESS</p>
+        <h2 class="section-title" id="access-title"><span class="phrase">目的地は、</span><span class="phrase">北会津町石原。</span></h2>
+        <address class="access-info">
+          福島県会津若松市北会津町石原406<br>
+          電話 <a href="tel:09053531124">090-5353-1124</a><br>
+          <a href="https://maps.google.com/maps?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%E5%8C%97%E4%BC%9A%E6%B4%A5%E7%94%BA%E7%9F%B3%E5%8E%9F406" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+        </address>
+      </div>
+      <div class="access-map fade" style="--i:1">
+        <iframe src="https://maps.google.com/maps?q=%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%E5%8C%97%E4%BC%9A%E6%B4%A5%E7%94%BA%E7%9F%B3%E5%8E%9F406&amp;output=embed" title="農家民宿 穂多瑠の地図（福島県会津若松市北会津町石原406）" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section tone-light" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="fade">
+        <p class="sublabel">QUESTION</p>
+        <h2 class="section-title" id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">気になる3つのこと。</span></h2>
+      </div>
+      <div class="faq-list fade" style="--i:1">
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-1"><span>予約はどうすればいいですか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-panel" id="faq-1"><div><p>お電話で直接ご連絡ください。料金や体験のご相談も、あわせてできるからです。番号は<a href="tel:09053531124">090-5353-1124</a>です。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-2"><span>何組まで泊まれますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-panel" id="faq-2"><div><p>1組限定です。農家の暮らしを、ひと組で使っていただく宿だからです。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-3"><span>体験はできますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-panel" id="faq-3"><div><p>農業体験と料理体験ができます。穂多瑠は農家の民宿だからです。内容はご予約のお電話でお尋ねください。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing tone-dark" aria-labelledby="closing-title">
+    <div class="closing-photo"><img class="" src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;rect=0,2142,3024,1890&amp;w=800&amp;h=500" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;rect=0,2142,3024,1890&amp;w=800&amp;h=500 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;auto=format&amp;fit=crop&amp;rect=0,2142,3024,1890&amp;w=1600&amp;h=1000 1600w" sizes="100vw" width="1600" height="1000" alt="空と山影を映す水面に、等間隔に並ぶ稲の苗" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;auto=format&amp;fit=crop&amp;w=800&amp;h=500'"></div>
+    <div class="container">
+      <h2 class="closing-title fade" id="closing-title"><span class="phrase">北会津の田んぼに、</span><span class="phrase">ひと組だけの夜。</span></h2>
+      <p class="closing-body fade" style="--i:1">泊まりたい日が決まったら、お電話を。</p>
+      <a class="call-button fade" style="--i:2" href="tel:09053531124"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>電話で予約・問い合わせる</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer tone-dark">
+  <div class="container">
+    <div class="footer-inner">
+      <p class="footer-name">農家民宿 穂多瑠</p>
+      <address class="footer-address">
+        福島県会津若松市北会津町石原406<br>
+        電話 <a href="tel:09053531124">090-5353-1124</a>
+      </address>
+      <p class="footer-note">このサイトは農家民宿 穂多瑠の紹介ページです。掲載写真はイメージです。</p>
+      <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+    </div>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<a class="call-bar" id="call-bar" href="tel:09053531124"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>電話する</a>
+
+<script>
+(function () {
+  // アコーディオン
+  document.querySelectorAll('.faq-toggle').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      document.getElementById(button.getAttribute('aria-controls')).classList.toggle('is-open', open);
+    });
+  });
+
+  var fades = document.querySelectorAll('.fade');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // フェードイン
+  var fadeObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-shown');
+      fadeObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fadeObserver.observe(el); });
+
+  // ファーストビューを過ぎたら固定バーを表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
